@@ -1,0 +1,106 @@
+<resources>
+    <string name="app_name">المحرك</string>
+    <string name="brand_tagline">كل ميزات اللياقة الاحترافية — مجانًا بالكامل</string>
+    <string name="step1_badge">المرحلة 1 • الهوية والتصميم العربي</string>
+    <string name="step1_ready_title">تم تجهيز نظام التصميم</string>
+    <string name="step1_ready_body">ألوان داكنة حديثة، خط Cairo العربي، اتجاه RTL أصيل، وأيقونة تطبيق مخصصة.</string>
+    <string name="step1_toggle_theme">تجربة تبديل المظهر</string>
+    <string name="theme_dark">المظهر الداكن</string>
+    <string name="theme_light">المظهر الفاتح</string>
+    <string name="cd_app_logo">شعار تطبيق المحرك</string>
+    <string name="cd_theme_toggle">تبديل المظهر بين الداكن والفاتح</string>
+
+    <!-- Bottom Navigation / Rail -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_discover">اكتشف</string>
+    <string name="nav_report">التقرير</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="cd_nav_bar">شريط التنقل الرئيسي</string>
+    <string name="shell_plans_loaded">الخطط المتاحة مجانًا: %1$d</string>
+    <string name="shell_workouts_done">الجلسات المكتملة: %1$d</string>
+    <string name="shell_all_free_badge">جميع الميزات مجانية ومفتوحة 100%</string>
+
+    <!-- Onboarding -->
+    <string name="action_skip">تخطي</string>
+    <string name="action_next">التالي</string>
+    <string name="action_continue">متابعة</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_start_now">ابدأ الآن</string>
+    <string name="action_go_home">الانتقال إلى الرئيسية</string>
+    <string name="cd_back_button">الرجوع للخطوة السابقة</string>
+
+    <string name="onboard_title_1">رحلتك الرياضية تبدأ من هنا</string>
+    <string name="onboard_body_1">مكتبة متكاملة من التمارين المنزلية واليوغا بدون معدات — مفتوحة بالكامل مجانًا وبدون إعلانات.</string>
+    <string name="onboard_title_2">خطة تمارين مصممة لك</string>
+    <string name="onboard_body_2">حدد هدفك ومناطق التركيز ومستوى لياقتك لنخصص برنامجًا أسبوعيًا يناسب يومك بدقة.</string>
+    <string name="onboard_title_3">تابع تقدمك بدقة كاملة</string>
+    <string name="onboard_body_3">تقارير أسبوعية وشهرية، منحنى الوزن، مؤشر BMI، وتقويم للسجل — كلها متاحة مجانًا.</string>
+
+    <!-- Profile Setup -->
+    <string name="setup_step_counter">%1$d / %2$d</string>
+    <string name="setup_gender_title">اختر الجنس</string>
+    <string name="setup_gender_sub">يساعدنا ذلك في حساب السعرات اليومية بدقة أعلى.</string>
+    <string name="setup_focus_title">ما مناطق التركيز؟</string>
+    <string name="setup_focus_sub">يمكنك اختيار منطقة واحدة أو أكثر وسنبرز الخطط المناسبة لك.</string>
+    <string name="setup_age_title">كم عمرك؟</string>
+    <string name="setup_age_sub">العمر يضبط شدة التوصيات وحساب الأيض الأساسي.</string>
+    <string name="setup_age_unit">سنة</string>
+    <string name="setup_height_title">ما طولك؟</string>
+    <string name="setup_height_sub">أدخل طولك بالسنتيمتر لحساب مؤشر كتلة الجسم BMI.</string>
+    <string name="setup_height_unit">سم</string>
+    <string name="setup_weight_title">ما وزنك الحالي؟</string>
+    <string name="setup_weight_sub">سيُحفظ كأول قراءة في منحنى تتبع وزنك.</string>
+    <string name="setup_weight_unit">كجم</string>
+    <string name="setup_activity_title">ما مستوى نشاطك؟</string>
+    <string name="setup_activity_sub">اختر الوصف الأقرب لنمط حركتك الأسبوعي.</string>
+    <string name="setup_goal_title">ما هدفك الرئيسي؟</string>
+    <string name="setup_goal_sub">سنوجّه اقتراحات الرئيسية والتقرير حول هذا الهدف.</string>
+    <string name="setup_pushup_title">كم تمرين ضغط يمكنك أداءه؟</string>
+    <string name="setup_pushup_sub">لتحديد مستوى البداية المناسب للياقتك.</string>
+    <string name="pushup_beginner_desc">أقل من 10 عدّات متواصلة</string>
+    <string name="pushup_intermediate_desc">من 10 إلى 25 عدّة متواصلة</string>
+    <string name="pushup_advanced_desc">أكثر من 25 عدّة متواصلة</string>
+    <string name="setup_weekly_title">كم يومًا تتمرن أسبوعيًا؟</string>
+    <string name="setup_weekly_sub">الانتظام أهم من القسوة — يمكنك التعديل لاحقًا في أي وقت.</string>
+    <string name="setup_days_unit">%1$d أيام أسبوعيًا</string>
+    <string name="setup_build_plan">تجهيز خطتي المجانية</string>
+
+    <string name="setup_building_title">نُجهّز خطتك الشخصية الآن</string>
+    <string name="setup_building_sub">نحلل أهدافك ومناطق التركيز لإعداد توصياتك داخل المحرك…</string>
+    <string name="setup_ready_title">خطتك جاهزة بالكامل!</string>
+    <string name="setup_ready_sub">كل البرامج، اليوغا، والتحليلات مفتوحة لك مجانًا وبدون قيود.</string>
+    <string name="setup_summary_bmi">مؤشر كتلة الجسم</string>
+    <string name="setup_summary_calories">الهدف اليومي المقدر</string>
+    <string name="setup_summary_kcal">%1$d سعرة</string>
+    <string name="setup_summary_days">هدف التمرين</string>
+    <string name="setup_summary_focus">مناطق التركيز</string>
+    <string name="cd_decrease">تقليل القيمة</string>
+    <string name="cd_increase">زيادة القيمة</string>
+
+    <!-- Home & Discover -->
+    <string name="home_greeting">أهلًا، %1$s</string>
+    <string name="home_free_pill">كل البرامج مجانية</string>
+    <string name="home_search_hint">ابحث عن تمرين أو عضلة أو يوغا…</string>
+    <string name="home_featured_title">خطة مخصصة لك</string>
+    <string name="home_daily_title">التمارين اليومية</string>
+    <string name="home_focus_title">مناطق التركيز الجسدية</string>
+    <string name="home_view_all">عرض الكل</string>
+    <string name="home_streak_label">سلسلة %1$d أيام</string>
+    <string name="home_goal_label">هدفك: %1$s</string>
+    <string name="plan_minutes">%1$d د</string>
+    <string name="plan_calories">%1$d سعرة</string>
+    <string name="plan_exercises_count">%1$d تمرين</string>
+    <string name="plan_count_label">%1$d برامج</string>
+    <string name="discover_title">اكتشف التمارين</string>
+    <string name="discover_subtitle">مكتبة كاملة مفتوحة مجانًا لجميع المستويات</string>
+    <string name="discover_filter_all">الكل</string>
+    <string name="discover_popular_title">الأكثر بحثًا</string>
+    <string name="discover_results_count">النتائج (%1$d)</string>
+    <string name="discover_empty_title">لا توجد تمارين مطابقة</string>
+    <string name="discover_empty_body">جرّب تغيير كلمات البحث أو إزالة الفلاتر لعرض جميع البرامج.</string>
+    <string name="discover_clear_filters">مسح الفلاتر</string>
+    <string name="cd_clear_search">مسح البحث</string>
+    <string name="cd_search_icon">أيقونة البحث</string>
+    <string name="preview_exercises_header">التمارين المضمنة</string>
+</resources>

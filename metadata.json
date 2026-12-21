@@ -1,0 +1,6 @@
+{
+  "name": "المحرك",
+  "description": "تطبيق المحرك للتمارين واللياقة البدنية بواجهة عربية تدعم اتجاه RTL",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
